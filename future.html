@@ -6,12 +6,13 @@
 <title>Future ISR · 우주기반 감시정찰 — 2026–2036 로드맵, 조달 전환, 유럽·민간 ISR, 시나리오</title>
 <meta name="description" content="2026–2036년 우주기반 감시정찰 전략 5개 장표. 군정찰위성-Ⅱ·SAR 군집·425 지상체 로드맵, 직접 소유·구독·혼합 조달 비교, 유럽 주요국과 EU·NATO·미국 AI 3사례, 2036년 두 시나리오와 정책 제언 3건. AI·데이터 병목과 국방부 AX 거점 적용안은 AI·AX 거점 페이지로 분리.">
 <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/main.css?v=20261205u">
+<link rel="stylesheet" href="css/main.css?v=20261206v4">
 <script>/* 테마 FOUC 방지 — 페인트 전에 저장된 테마 적용 */
 (function(){try{var t=localStorage.getItem('isr-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
 </script>
 </head>
 <body>
+<div class="readbar" aria-hidden="true"><i></i></div>
 <a class="skip" href="#main">본문으로 이동</a>
 
 <header class="topbar">
@@ -47,7 +48,8 @@
 
 <main id="main">
 
-  <div class="pagehead">
+  <div class="pagehead ds">
+    <div class="pagehead-deco" aria-hidden="true"></div>
     <div class="wrap">
       <p class="crumb">Future ISR · 2026 → 2036</p>
       <h1>다음 10년: 2026–2036 우주기반 감시정찰(ISR) 발전 전략</h1>
@@ -55,6 +57,11 @@
         위성 확보를 넘어 민간·동맹 연계와 AI 처리 역량까지, 향후 10년 우주기반 감시정찰의 핵심 대비 방향을 짚음.
         국방 AI의 적용 조건은 <a href="ax-hub.html">AI·AX 거점</a> 페이지에서 따로 다룸.
       </p>
+      <div class="dskpi" role="list" aria-label="핵심 지표">
+        <div class="kpi" role="listitem"><span class="kpi-v">2027<em>년</em></span><span class="kpi-k">군정찰위성-Ⅱ 착수 (계획)</span></div>
+        <div class="kpi" role="listitem"><span class="kpi-v">1조 8,000<em>억</em></span><span class="kpi-k">군정찰위성-Ⅱ 규모 (의결 당시)</span></div>
+        <div class="kpi" role="listitem"><span class="kpi-v">19<em>개국</em></span><span class="kpi-k">NATO APSS · Aquila</span></div>
+      </div>
       <div class="meta-line">
         <span>공식 계획 2026–2036</span>
         <span>해외 사례 유럽·미국·EU/NATO</span>
@@ -82,7 +89,7 @@
         <h2>2026–2036 공식 로드맵: 군정찰위성-Ⅱ 착수와 군집·지상체 병행</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
-          <p><b>2027년 군정찰위성-Ⅱ 착수와 초소형 군집 발사</b>가 맞물리면서, 늘어난 자료를 처리·전달할 <b>지상 연계가 같은 시기에 준비되는지</b>가 핵심임.</p>
+          <p><b>2027년 군정찰위성-Ⅱ 착수와 초소형 군집 발사</b>가 맞물리면서, 늘어난 자료를 처리·전달할 <b><mark class="hl">지상 연계가 같은 시기에 준비되는지</mark></b>가 핵심임.</p>
         </div>
       </div>
 
@@ -216,6 +223,21 @@
             <a class="srclink" href="archive.html?source=SRC-046">SRC-046</a></p>
         </div>
       </div>
+
+      <div class="cbar-box mt14">
+        <div class="cbar-h"><b>사업 규모 비교</b><small>문서 제시값 · 집행액 아님</small></div>
+        <div class="cbar-row">
+          <span class="cbar-k">군정찰위성-Ⅱ</span>
+          <span class="cbar-track"><i class="cbar-fill" style="width:100%"></i></span>
+          <span class="cbar-v">1조 8,000억</span>
+        </div>
+        <div class="cbar-row">
+          <span class="cbar-k">초소형위성체계</span>
+          <span class="cbar-track"><i class="cbar-fill c2" style="width:79%"></i></span>
+          <span class="cbar-v">1조 4,223억</span>
+        </div>
+        <p class="cbar-cap">막대 길이 = 금액 비율 · 군정찰위성-Ⅱ 2027–2035 의결 당시 계획, 초소형 2022–2030 사업개요 계획값</p>
+      </div>
     </div>
   </section>
 
@@ -228,7 +250,7 @@
         <h2>조달 방식의 전환: 직접 소유에서 서비스 구독·가상 군집으로</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
-          <p>위성을 <b>직접 사서 갖는 길</b>, <b>필요할 때 영상만 빌리는 길</b>, <b>둘을 섞는 길</b> — 어느 쪽을 고르느냐로 검증 방식과 책임이 달라짐.</p>
+          <p>위성을 <b>직접 사서 갖는 길</b>, <b>필요할 때 영상만 빌리는 길</b>, <b><mark class="hl">둘을 섞는 길</mark></b> — 어느 쪽을 고르느냐로 검증 방식과 책임이 달라짐.</p>
         </div>
       </div>
       <p class="sec-desc">
@@ -314,7 +336,7 @@
         <h2>유럽·글로벌 ISR 동향: 공동 조달(EU·NATO)과 민간 상용 서비스, 분석 AI 확대</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
-          <p>유럽은 나라끼리 <b>돈과 위성을 모으고</b>, 민간 기업은 위성을 팔지 않고 <b>‘찍어 주는 서비스’</b>를 팔기 시작함.</p>
+          <p>유럽은 나라끼리 <b>돈과 위성을 모으고</b>, 민간 기업은 위성을 팔지 않고 <b><mark class="hl">‘찍어 주는 서비스’</mark></b>를 팔기 시작함.</p>
         </div>
       </div>
       <p class="sec-desc">
@@ -344,6 +366,12 @@
             <a class="srclink" href="archive.html?source=SRC-074">SRC-074</a>
             <a class="srclink" href="archive.html?source=SRC-224">SRC-224</a></p>
         </div>
+      </div>
+
+      <div class="keyfigs mt14">
+        <div class="keyfig"><span class="kf-v">약 73억<em>유로</em></span><span class="kf-k">EDF 유럽방위기금 (2021–2027)</span></div>
+        <div class="keyfig"><span class="kf-v">19<em>개국</em></span><span class="kf-k">NATO APSS · Aquila 가상 군집</span></div>
+        <div class="keyfig hot"><span class="kf-v">2억 9,000만<em>달러</em></span><span class="kf-k">NGA Luno A · 10개 공급업체 5년</span></div>
       </div>
 
       <h3>유럽 주요 국가의 감시정찰 위성 사업</h3>
@@ -560,7 +588,7 @@
         <h2>2036년 2대 시나리오: 자체 정밀·군집 중심 vs 국가·상용 하이브리드</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
-          <p>A안은 <b>우리가 다 갖는 쪽</b>, B안은 <b>필요한 만큼 빌려 쓰는 쪽</b>. 하나를 고르는 문제가 아니라 <b>비율 문제</b>임.</p>
+          <p>A안은 <b>우리가 다 갖는 쪽</b>, B안은 <b>필요한 만큼 빌려 쓰는 쪽</b>. 하나를 고르는 문제가 아니라 <b><mark class="hl">비율 문제</mark></b>임.</p>
         </div>
       </div>
       <p class="sec-desc">
@@ -637,7 +665,7 @@
         <h2>차기 계획 정책 제언: 증빙 기록·공동평가·혼합 조달, 그리고 양재 AX 시범 우선 지정</h2>
         <div class="tldr">
           <span class="tldr-k">10초 핵심 요약</span>
-          <p>세 제언은 결국 한 방향임 — <b>“무엇을 언제 받았는지 기록으로 남기고, 같은 문제로 견줘 보자”</b>. 그 첫 시험장은 <b>공군 양재 항공우주 AX 거점</b>임.</p>
+          <p>세 제언은 결국 한 방향임 — <b>“무엇을 언제 받았는지 기록으로 남기고, 같은 문제로 견줘 보자”</b>. 그 첫 시험장은 <b><mark class="hl">공군 양재 항공우주 AX 거점</mark></b>임.</p>
         </div>
       </div>
       <div class="recs mt20">
@@ -679,7 +707,7 @@
         </article>
       </div>
 
-      <div class="verdict mt20">
+      <div class="verdict focal mt20">
         <span class="vk">우선 승인 과제</span>
         <p><b>공군 양재 AX 거점에 위성영상 공동학습·독립 검증 시범과제를 우선 지정</b>하고, 군 소요기관·군 판독기관·체계기관의 책임을 분장함.
           과제 내용과 첫 1년 일정·책임 분장은 <a href="ax-hub.html#pilot">AI·AX 거점 ④</a>에서 정리함.
@@ -760,6 +788,6 @@
   </div>
 </footer>
 
-<script src="js/site.js?v=20261205u"></script>
+<script src="js/site.js?v=20261206v4"></script>
 </body>
 </html>
