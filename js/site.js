@@ -201,7 +201,7 @@
         e.target.classList.add('in');
         io.unobserve(e.target);
       });
-    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.01 });
+    }, { rootMargin: '0px 0px 0px 0px', threshold: 0.01 });
 
     var vh = window.innerHeight || 800;
     Array.prototype.forEach.call(els, function (el) {
