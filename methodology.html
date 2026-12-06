@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 활용·검증 방법론 · 우주기반 감시정찰 — 역할 분담과 교차 검증</title>
+<meta name="description" content="AI 활용 4단계 워크플로우, 산출물에서 찾아 고친 오류 7건, 6단계 교차 검증 루틴, 인간-AI 역할 분담.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/main.css?v=20261205u">
+<script>/* 테마 FOUC 방지 — 페인트 전에 저장된 테마 적용 */
+(function(){try{var t=localStorage.getItem('isr-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="3.2" fill="#fff" stroke="none"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-28 12 12)"/>
+        </svg>
+      </span>
+      <span>우주기반 감시정찰</span>
+      <em>2016–2036 브리핑</em>
+    </a>
+    <div class="topbar-tools">
+      <nav class="nav" id="nav" aria-label="주요 페이지">
+        <a href="index.html">개요</a>
+        <a href="history.html">ISR History</a>
+        <a href="future.html">Future ISR</a>
+        <a href="ax-hub.html">AI·AX 거점</a>
+        <a href="methodology.html" aria-current="page">방법론·AI</a>
+        <a href="archive.html">출처·자료실</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="화면 테마 전환: 다크 모드로 보기" aria-pressed="false" title="화면 테마 전환 (라이트/다크)">
+        <svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.7A8.6 8.6 0 1 1 9.3 3.6a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
+        <svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.7v2.1M12 19.2v2.1M2.7 12h2.1M19.2 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5 17 7M7 17l-1.5 1.5"/></svg>
+        <span class="tt-label"><span class="tt-to-dark">다크</span><span class="tt-to-light">라이트</span></span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <div class="pagehead">
+    <div class="wrap">
+      <p class="crumb">METHOD · AI WORKFLOW</p>
+      <h1>AI 활용·검증 방법론: 역할 분담과 교차 검증 체계</h1>
+      <p class="lead">
+        자료 수집부터 최종 검수까지 4단계로 나누고, AI가 만든 문장과 숫자는 원문 대조로 통과시킴.
+        생성·정리는 AI, 판단·책임은 사람.
+      </p>
+    </div>
+  </div>
+
+  <nav class="anchorbar" aria-label="이 페이지의 영역 이동">
+    <div class="wrap">
+      <a href="#workflow"><b>①</b> 작업 흐름</a>
+      <a href="#errors"><b>②</b> 오류 교정</a>
+      <a href="#verification"><b>③</b> 검증 루틴</a>
+      <a href="#roles"><b>④</b> 역할 분담</a>
+    </div>
+  </nav>
+
+  <!-- 01 작업 흐름 -->
+  <section class="section slide s-a sx-cobalt" id="workflow">
+    <span class="slide-wm" aria-hidden="true">01</span>
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="slide-tag"><b>01</b><span>작업 흐름</span><em>WORKFLOW</em></div>
+        <h2>AI 활용 4단계 워크플로우: 자료 수집부터 최종 검수까지</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>AI가 <b>모으고·정리하고·그리는</b> 일을 하고, <b>무엇을 쓸지 정하는 판단</b>은 사람이 함.</p>
+        </div>
+      </div>
+      <p class="sec-desc">검색·원문 열람·코드 작성·화면 확인 도구를 한 흐름으로 묶고, 단계마다 사람의 판단을 끼워 넣음.</p>
+
+      <div class="flow four mt20">
+        <div class="step">
+          <div class="sn">01 · 자료</div>
+          <div class="st">수집·선별</div>
+          <div class="sp">공개된 것만 골라 담기</div>
+          <div class="sd">검색으로 후보를 모으고 기관·발표일·문서 종류를 확인해 공개 원문만 남김. 내부·비공개 자료는 제외</div>
+        </div>
+        <div class="step">
+          <div class="sn">02 · 구조</div>
+          <div class="st">요구사항 ↔ 화면</div>
+          <div class="sp">빠진 항목 먼저 찾기</div>
+          <div class="sd">과제 안내서의 6개 분석 항목과 6개 페이지를 표로 대응시킴. 빠진 항목을 먼저 찾음</div>
+        </div>
+        <div class="step">
+          <div class="sn">03 · 시각화</div>
+          <div class="st">표·도해·타임라인</div>
+          <div class="sp">숫자를 그림으로 바꾸기</div>
+          <div class="sd">문장을 지표·비교·단계 흐름으로 바꿈. 숫자는 집계 기준과 함께만 표시</div>
+        </div>
+        <div class="step">
+          <div class="sn">04 · 검증</div>
+          <div class="st">원문 대조·링크·화면</div>
+          <div class="sp">틀린 것 잡아내기</div>
+          <div class="sd">검색 결과와 원문을 대조하고 URL 상태와 브라우저 렌더를 확인. 틀린 것은 기록과 함께 수정</div>
+        </div>
+      </div>
+
+      <div class="tbl-wrap mt20">
+        <table class="tbl">
+          <caption>단계별 사용 도구와 산출물</caption>
+          <thead>
+            <tr><th scope="col" style="width:14%">단계</th><th scope="col" style="width:26%">사용한 능력</th><th scope="col" style="width:28%">산출물</th><th scope="col">사람이 한 일</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">자료 수집</th><td>웹 검색, 원문 페이지·PDF 열람</td><td>공개 출처 106건(신규 29건 · 추가 1건 · 국방 AI·AX 14건)</td><td>기관 성격·공개 여부 판단</td></tr>
+            <tr><th scope="row">구조화</th><td>요구사항 분석, 표 생성</td><td>6개 분석 영역·6개 페이지 구조</td><td>발표 흐름·우선순위 결정</td></tr>
+            <tr><th scope="row">작성</th><td>HTML·CSS·JS 생성, 데이터 정리</td><td>6개 정적 페이지, 인터랙티브 필터</td><td>문장·수치 최종 확인</td></tr>
+            <tr><th scope="row">검증</th><td>링크 상태 확인, 교차 대조, 화면 렌더 확인</td><td>원문 대조 기록 46건</td><td>해석·평가 문장 승인</td></tr>
+          </tbody>
+        </table>
+        <p class="tbl-note">AI가 만든 문장도 채택 여부와 최종 책임은 팀에 있음.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 오류 교정 -->
+  <section class="section slide s-b sx-amber" id="errors">
+    <span class="slide-wm" aria-hidden="true">02</span>
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="slide-tag"><b>02</b><span>오류 교정</span><em>ERROR CORRECTION</em></div>
+        <h2>AI 산출물 오류 교정 7건: 수치·시점·출처 불일치 차단</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>7건 모두 <b>AI가 쓴 문장을 원문과 맞춰 보는 과정</b>에서 나왔고, 원인은 비슷한 <b>네 갈래</b>였음.</p>
+        </div>
+      </div>
+      <p class="sec-desc">7건 모두 산출물을 원문과 대조하는 과정에서 나옴 — 원인은 ①요약만 보고 씀 ②집계 기준 섞임 ③원문 자체의 오기 ④링크 상태 미확인 네 갈래. 항목을 눌러 수정 전·후를 확인.</p>
+
+      <div class="grid mt20" style="gap:8px">
+
+        <details class="tl-item">
+          <summary>
+            <span class="t-main"><span class="t-title">오류 1 · 내부 보관자료 6건이 ‘공개 출처’ 목록에 섞여 있었다</span><span class="badge rose">출처의 성격</span></span>
+            <span class="t-sum">출처 68건 중 6건이 프로젝트 보관자료(비공개 링크)였음. 공개자료 100% 원칙에 어긋남.</span>
+          </summary>
+          <div class="tl-body">
+            <p><b>수정 전</b> FILE-018·032·044·049·058·117 등 6건을 공개 출처 목록에 포함.</p>
+            <p><b>수정 후</b> 6건 전부 삭제. 같은 주장을 뒷받침하는 공개 원문 29건을 새로 찾아 대체하고, 출처 목록 92건 전부를 공개자료로 재구성. 2026-12-05 국방 AI·AX 거점 14건을 더해 현재 106건.</p>
+            <p class="small">확인 방법: 출처 목록의 링크를 전수 점검(비공개 Drive 링크 401 확인) → 공개 대체 출처 검색. 결과: <a href="archive.html">출처·자료실</a></p>
+          </div>
+        </details>
+
+        <details class="tl-item">
+          <summary>
+            <span class="t-main"><span class="t-title">오류 2 · 같은 해 예산을 ‘정부안’과 ‘확정’으로 섞어 썼다</span><span class="badge green">집계 기준</span></span>
+            <span class="t-sum">2023년 425 예산을 917.65억과 903.95억으로 혼용. 어느 값이 국회 확정액인지 화면에서 알 수 없었음.</span>
+          </summary>
+          <div class="tl-body">
+            <p><b>수정 후</b> 모든 금액에 집계 기준 태그를 붙임. 정부안 917.65억 / 확정 903.95억 / 감액 13.70억으로 분리 표기.</p>
+            <p class="small">확인: 국회예산정책처 심의결과 인쇄 96·313쪽 <a class="srclink" href="archive.html?source=SRC-038">SRC-038</a> · 화면 적용: <a href="history.html#budget">ISR History ③ 예산</a></p>
+          </div>
+        </details>
+
+        <details class="tl-item">
+          <summary>
+            <span class="t-main"><span class="t-title">오류 3 · NATO APSS 참여국 17개국 고정</span><span class="badge violet">수치 혼동</span></span>
+            <span class="t-sum">2024년 8월 보도의 “17개국·10억 달러”를 현재 값처럼 사용.</span>
+          </summary>
+          <div class="tl-body">
+            <p><b>수정 후</b> NATO 현황 페이지(2026-11-05 갱신) 기준 19개국으로 표기하고, 2024년 보도는 시점 값을 함께 기록.</p>
+            <p class="small">확인: <a class="srclink" href="archive.html?source=SRC-205">SRC-205</a> · 보도 시점 값 <a class="srclink" href="archive.html?source=SRC-208">SRC-208</a></p>
+          </div>
+        </details>
+
+        <details class="tl-item">
+          <summary>
+            <span class="t-main"><span class="t-title">오류 4 · SARah 2·3호기 발사일이 ‘2021년 12월’로 적혀 있었다</span><span class="badge amber">원문 오기</span></span>
+            <span class="t-sum">한 위성정보 사이트 본문의 “2021년 12월 24일 발사”를 그대로 인용할 뻔했음.</span>
+          </summary>
+          <div class="tl-body">
+            <p><b>수정 후</b> 발사사·보도·다른 위성 목록을 교차 대조해 2023년 12월 24일로 확정. 원문 사이트의 오기를 확인하고 그 사이트 값은 쓰지 않음.</p>
+            <p class="small">확인: <a class="srclink" href="archive.html?source=SRC-209">SRC-209</a>
+              <a class="srclink" href="archive.html?source=SRC-210">SRC-210</a></p>
+          </div>
+        </details>
+
+        <details class="tl-item">
+          <summary>
+            <span class="t-main"><span class="t-title">오류 5 · 2026년 결산 빈 값의 0 대입 위험</span><span class="badge">빈 값</span></span>
+            <span class="t-sum">차트 데이터에서 결산 지출이 비어 있는 2026년을 0으로 두면 “지출이 없었다”로 읽힘.</span>
+          </summary>
+          <div class="tl-body">
+            <p><b>수정 후</b> null로 유지하고 차트에 ‘미수록’으로 표시. 결산 조사원장 기준일(2026-11-05)을 함께 적음.</p>
+            <p class="small">확인: <a class="srclink" href="archive.html?source=SRC-037">SRC-037</a> · 화면 적용: <a href="history.html#budget">예산 차트</a></p>
+          </div>
+        </details>
+
+        <details class="tl-item">
+          <summary>
+            <span class="t-main"><span class="t-title">오류 6 · 4호기 ‘운용 중단 보도’의 ‘위성 손실’ 확대</span><span class="badge rose">과잉 해석</span></span>
+            <span class="t-sum">2026년 10월 단독 보도를 “4호기 운용 불가”로 요약.</span>
+          </summary>
+          <div class="tl-body">
+            <p><b>수정 후</b> “보도 시점에 운용이 잠정 중단됐다”로 한정하고, 원인·복구 여부는 ‘확인 불가’로 표기.</p>
+            <p class="small">확인: <a class="srclink" href="archive.html?source=SRC-042">SRC-042</a></p>
+          </div>
+        </details>
+
+        <details class="tl-item">
+          <summary>
+            <span class="t-main"><span class="t-title">오류 7 · 403 응답의 ‘링크 확인 완료’ 처리</span><span class="badge amber">링크 상태</span></span>
+            <span class="t-sum">URL 응답 코드를 확인하지 않고 모든 출처를 ‘원문 확인’으로 표기.</span>
+          </summary>
+          <div class="tl-body">
+            <p><b>수정 후</b> 전 출처 URL을 자동 점검(2026-12-01). 200과 403(봇 차단)을 구분해 403은 “브라우저 열람 필요”로 상태에 명시.</p>
+            <p class="small">결과(2026-12-01): 공개 92건 중 200 응답 81건 · 자동 차단(403) 9건 · 202/429 2건. 차단된 페이지는 모두 브라우저에서 열람 가능.</p>
+            <p class="small">2026-12-05 추가 등록 14건 별도 점검: 200 응답 12건 · 자동 차단(403) 2건(본문 확인 범위는 각 카드의 ‘확인 상태’에 표시).</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 검증 루틴 -->
+  <section class="section slide s-a sx-teal" id="verification">
+    <span class="slide-wm" aria-hidden="true">03</span>
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="slide-tag"><b>03</b><span>검증 루틴</span><em>VERIFICATION</em></div>
+        <h2>6단계 교차 검증 루틴: 원문 대조 기반 사실 확인</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>한 번 보고 끝내지 않고 <b>링크 → 원문 → 교차 → 기준 → 화면 → 기록</b> 6단계를 순서대로 통과시킴.</p>
+        </div>
+      </div>
+      <p class="sec-desc">한 번의 확인으로 끝내지 않음. 링크 → 원문 → 교차 → 태그 → 화면 → 기록 순서로 통과시킴.</p>
+
+      <div class="flow mt20">
+        <div class="step"><div class="sn">STEP 01</div><div class="st">링크 상태</div><div class="sp">주소가 살아 있는지</div><div class="sd">URL 응답 코드 확인 · 200/403/404 구분</div></div>
+        <div class="step"><div class="sn">STEP 02</div><div class="st">원문 대조</div><div class="sp">그 문장이 그 문서에 있는지</div><div class="sd">인용 문장이 실제 페이지·PDF에 있는지 확인</div></div>
+        <div class="step"><div class="sn">STEP 03</div><div class="st">교차 확인</div><div class="sp">다른 자료와 숫자가 맞는지</div><div class="sd">수치·날짜는 2개 이상 출처로 비교</div></div>
+        <div class="step"><div class="sn">STEP 04</div><div class="st">집계 기준</div><div class="sp">금액에 기준을 붙였는지</div><div class="sd">모든 금액에 정부안·확정·집행·계획 태그</div></div>
+        <div class="step"><div class="sn">STEP 05</div><div class="st">화면 확인</div><div class="sp">화면에서 깨지지 않는지</div><div class="sd">브라우저로 6개 페이지 렌더·링크 동작 확인</div></div>
+        <div class="step"><div class="sn">STEP 06</div><div class="st">기록</div><div class="sp">확인한 범위를 남겼는지</div><div class="sd">확인 수준·한계를 자료실에 남김(46건)</div></div>
+      </div>
+
+      <div class="note rule mt20">
+        <span class="note-k">표기 규칙</span>
+        화면의 배지는 확인 수준을 뜻함 — <span class="badge green">직접 확인</span> 이번에 원문을 열어 확인 ·
+        <span class="badge blue">기존 대조</span> 이전 판본의 대조 기록 인용 ·
+        <span class="badge amber">403 · 브라우저</span> 자동 요청은 차단, 브라우저 열람 가능 ·
+        <span class="badge rose">확인 불가</span> 공개 원문 미확보로 판단 보류.
+      </div>
+
+      <details class="tl-item mt14">
+        <summary>
+          <span class="t-main"><span class="t-title">표기별 실제 적용 사례 보기</span><span class="badge">4건</span></span>
+          <span class="t-sum">직접 확인·기존 대조·403 차단·확인 불가가 각각 어떤 자료에 붙었는지.</span>
+        </summary>
+        <div class="tl-body">
+          <div class="tbl-wrap">
+            <table class="tbl">
+              <thead>
+                <tr><th scope="col" style="width:22%">표기</th><th scope="col" style="width:38%">뜻</th><th scope="col">예</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row"><span class="badge green">직접 확인</span></th><td>해당 대목을 이번에 직접 열어 확인</td><td>NATO APSS 페이지, ICEYE 보도자료</td></tr>
+                <tr><th scope="row"><span class="badge blue">기존 대조</span></th><td>이전 판본의 대조 결과를 읽고 인용</td><td>국정과제 109 분기 실적</td></tr>
+                <tr><th scope="row"><span class="badge amber">403 · 브라우저</span></th><td>자동 요청은 차단되나 브라우저에서 열람 가능</td><td>Breaking Defense, SEC EDGAR</td></tr>
+                <tr><th scope="row"><span class="badge rose">확인 불가</span></th><td>공개 원문을 확보하지 못해 판단하지 않음</td><td>타당성조사 결과서, 기품원·KIDA 역할</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <!-- 04 역할 분담 -->
+  <section class="section slide s-b sx-violet" id="roles">
+    <span class="slide-wm" aria-hidden="true">04</span>
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="slide-tag"><b>04</b><span>역할 분담</span><em>ROLES</em></div>
+        <h2>인간-AI 역할 분담: 생성·정리는 AI, 판단·책임은 사람</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>AI는 <b>초안·정리·검증 보조</b>, 사람은 <b>문제 설정·판단·최종 책임</b>. AI가 만든 문장도 채택 여부는 사람이 정함.</p>
+        </div>
+      </div>
+      <p class="sec-desc">팀은 문제 설정·자료 판단·발표 구성을 맡고, AI는 초안·구조화·검증 보조를 맡음.</p>
+
+      <div class="flowd mt20">
+        <div class="fd-node">
+          <span class="fd-ico">①</span>
+          <b>사람 · 팀</b>
+          <em>기획 · 판단</em>
+          <p>무엇을 분석할지, 어떤 자료를 쓸지, 어떤 문장을 채택할지 정함</p>
+        </div>
+        <div class="fd-link"><i>⇄</i><small>요구·질문</small></div>
+        <div class="fd-node">
+          <span class="fd-ico">②</span>
+          <b>AI 정리</b>
+          <em>수집 · 생성</em>
+          <p>검색·구조화, HTML/CSS/JS 작성, 표·도해, 원문 대조 보조</p>
+        </div>
+        <div class="fd-link"><i>⇄</i><small>초안·검증 결과</small></div>
+        <div class="fd-node">
+          <span class="fd-ico">③</span>
+          <b>사람 · 최종 검수</b>
+          <em>승인 · 책임</em>
+          <p>모든 수치·날짜·인용의 채택 여부와 ‘확인 불가’ 판정</p>
+        </div>
+      </div>
+
+      <div class="tbl-wrap mt20">
+        <table class="tbl">
+          <caption>역할 분담</caption>
+          <thead>
+            <tr><th scope="col" style="width:22%">구분</th><th scope="col">역할</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">팀(다이너마이트)</th><td>분석 대상·범위 설정, 자료의 공개 여부 판단, 해석·평가 문장 승인, 발표 구성</td></tr>
+            <tr><th scope="row">AI 에이전트</th><td>자료 검색·정리, 요구사항 매핑, HTML/CSS/JS 작성, 표·도해 생성, 원문 대조·링크 점검</td></tr>
+            <tr><th scope="row">사람의 최종 확인</th><td>모든 수치·날짜·인용의 채택 여부, ‘확인 불가’ 판정</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid g2 mt20">
+        <div class="card">
+          <h4 class="mt0">검토 범위</h4>
+          <ul>
+            <li>이번 개정에서 신규 출처 29건의 본문·발표일·수치를 직접 확인함.</li>
+            <li>기존 출처 62건은 이전 대조기록을 유지하되, 링크 상태를 2026-12-01에 다시 점검함.</li>
+            <li>문헌 발행일·사건일·원장 기준일을 따로 표시함. 링크가 열린다는 사실이 내용 전체의 사실을 증명하지는 않음.</li>
+          </ul>
+          <p class="mt14"><a class="btn" href="archive.html#reviews">원문 대조 기록 46건 보기 →</a></p>
+        </div>
+        <div class="card">
+          <h4 class="mt0">이 브리핑이 하지 않는 것</h4>
+          <ul>
+            <li>확인되지 않은 성능 수치·확률·절감률을 만들지 않음.</li>
+            <li>계획서의 목표를 달성 실적으로, 기업 발표를 독립 성능평가로 바꾸지 않음.</li>
+            <li>서로 다른 집계 범위의 금액을 더해 총액으로 제시하지 않음.</li>
+            <li>기록의 부재를 활동의 부재로 해석하지 않음.</li>
+            <li>비공개·내부 자료를 사용하지 않음.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<nav class="pager" aria-label="장 이동">
+  <div class="wrap">
+    <a class="prev" href="ax-hub.html"><span class="pk">← 이전 장</span> AI·AX 거점</a>
+    <a class="next" href="archive.html"><span class="pk">다음 장 →</span> 출처·자료실</a>
+  </div>
+</nav>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand">
+      <span style="width:20px;height:20px;border-radius:5px;background:linear-gradient(145deg,#1E3A8A,#2563EB);display:inline-block"></span>
+      우주기반 감시정찰 브리핑 · 2016–2036
+    </div>
+    <p>공개 문헌과 공개 원문만 인용한 연구 브리핑임. 기관의 공식 입장이 아니며, 팀의 정리·제언을 포함함.</p>
+    <nav class="fnav" aria-label="바닥 메뉴">
+      <a href="index.html">개요</a>
+      <a href="history.html">ISR History</a>
+      <a href="future.html">Future ISR</a>
+      <a href="ax-hub.html">AI·AX 거점</a>
+      <a href="methodology.html">방법론·AI</a>
+      <a href="archive.html">출처·자료실</a>
+    </nav>
+    <p>원자료 기준일 2026-11-13 · 유럽·민간 ISR 보완 확인일 2026-12-01 · 국방 AI·AX 거점 보완 확인일 2026-12-05 · 공개 출처 106건(내부·비공개 0건).
+    계획서의 목표·기한과 실제 집행·운용 실적은 구분해 표시하며, 확인되지 않은 수치는 제시하지 않음.</p>
+  </div>
+</footer>
+
+<script src="js/site.js?v=20261205u"></script>
+</body>
+</html>

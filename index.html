@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>개요 · 우주기반 감시정찰(ISR) 브리핑 — 425사업과 초소형위성체계</title>
+<meta name="description" content="425사업 1~5호기 전력화와 초소형위성체계, 군정찰위성-Ⅱ, 유럽·민간 상용 ISR 전환과 국방 AI 검증·AX 거점 적용안을 공개자료 106건으로 정리한 브리핑.">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/main.css?v=20261205u">
+<script>/* 테마 FOUC 방지 — 페인트 전에 저장된 테마 적용 */
+(function(){try{var t=localStorage.getItem('isr-theme');document.documentElement.setAttribute('data-theme',t==='dark'?'dark':'light');}catch(e){document.documentElement.setAttribute('data-theme','light');}})();
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 이동</a>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <span class="mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="3.2" fill="#fff" stroke="none"/>
+          <ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(-28 12 12)"/>
+        </svg>
+      </span>
+      <span>우주기반 감시정찰</span>
+      <em>2016–2036 브리핑</em>
+    </a>
+    <div class="topbar-tools">
+      <nav class="nav" id="nav" aria-label="주요 페이지">
+        <a href="index.html" aria-current="page">개요</a>
+        <a href="history.html">ISR History</a>
+        <a href="future.html">Future ISR</a>
+        <a href="ax-hub.html">AI·AX 거점</a>
+        <a href="methodology.html">방법론·AI</a>
+        <a href="archive.html">출처·자료실</a>
+      </nav>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-label="화면 테마 전환: 다크 모드로 보기" aria-pressed="false" title="화면 테마 전환 (라이트/다크)">
+        <svg class="ico ico-moon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.4 14.7A8.6 8.6 0 1 1 9.3 3.6a6.9 6.9 0 0 0 11.1 11.1Z"/></svg>
+        <svg class="ico ico-sun" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="12" cy="12" r="4.1"/><path d="M12 2.7v2.1M12 19.2v2.1M2.7 12h2.1M19.2 12h2.1M5.5 5.5l1.5 1.5M17 17l1.5 1.5M18.5 5.5 17 7M7 17l-1.5 1.5"/></svg>
+        <span class="tt-label"><span class="tt-to-dark">다크</span><span class="tt-to-light">라이트</span></span>
+      </button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- Hero : 딥 스페이스 배너 + 궤도 지구본 + 핵심 지표 4개 -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-deco" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hero-eyebrow"><i aria-hidden="true"></i>SPACE ISR · RESEARCH BRIEFING · 2016–2036</p>
+        <h1 id="hero-title">우주기반 감시정찰(ISR) 브리핑<br><span class="hl">425사업과 초소형위성체계</span></h1>
+        <p class="hero-lead">
+          425사업 전력화 경과부터 초소형위성체계·군정찰위성-Ⅱ,
+          유럽·민간 상용 ISR 전환까지 핵심 흐름을 정리함.
+        </p>
+        <div class="hero-meta">
+          <span>기준 시점 2026-12-01</span>
+          <span>과거 기록 83건 중 핵심 지표</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <svg class="orb" viewBox="0 0 560 560" role="img" aria-label="지구 궤도 위를 도는 425사업 EO/IR·SAR 위성과 초소형 군집위성, 지상체 교신을 나타낸 개념 도해">
+          <defs>
+            <radialGradient id="gGlobe" cx="36%" cy="28%" r="82%">
+              <stop offset="0%" stop-color="#1E4E8F"/>
+              <stop offset="52%" stop-color="#0E2B53"/>
+              <stop offset="100%" stop-color="#06162C"/>
+            </radialGradient>
+            <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#2563EB" stop-opacity=".38"/>
+              <stop offset="55%" stop-color="#38BDF8" stop-opacity=".12"/>
+              <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="gShade" cx="36%" cy="28%" r="82%">
+              <stop offset="0%" stop-color="#06162C" stop-opacity="0"/>
+              <stop offset="70%" stop-color="#06162C" stop-opacity=".18"/>
+              <stop offset="100%" stop-color="#030B18" stop-opacity=".92"/>
+            </radialGradient>
+            <linearGradient id="gOrbit" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#7DD3FC" stop-opacity=".08"/>
+              <stop offset="45%" stop-color="#93C5FD" stop-opacity=".78"/>
+              <stop offset="100%" stop-color="#60A5FA" stop-opacity=".12"/>
+            </linearGradient>
+            <linearGradient id="gOrbitMicro" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#34D399" stop-opacity=".10"/>
+              <stop offset="45%" stop-color="#6EE7B7" stop-opacity=".60"/>
+              <stop offset="100%" stop-color="#34D399" stop-opacity=".10"/>
+            </linearGradient>
+            <linearGradient id="gPanel" x1="0" y1="0" x2="0.35" y2="1">
+              <stop offset="0%" stop-color="#3A6DA8"/>
+              <stop offset="48%" stop-color="#1B3F68"/>
+              <stop offset="100%" stop-color="#0B2140"/>
+            </linearGradient>
+            <linearGradient id="gDish" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#EAF3FF" stop-opacity=".92"/>
+              <stop offset="100%" stop-color="#7FA8D6" stop-opacity=".45"/>
+            </linearGradient>
+            <radialGradient id="gSatGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#7DD3FC" stop-opacity=".22"/>
+              <stop offset="55%" stop-color="#3B82F6" stop-opacity=".10"/>
+              <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="gBeam" cx="50%" cy="0%" r="100%">
+              <stop offset="0%" stop-color="#A7D0FF" stop-opacity=".55"/>
+              <stop offset="55%" stop-color="#60A5FA" stop-opacity=".20"/>
+              <stop offset="100%" stop-color="#60A5FA" stop-opacity="0"/>
+            </radialGradient>
+            <pattern id="pDots" width="11" height="11" patternUnits="userSpaceOnUse">
+              <circle cx="2.6" cy="2.6" r="1.05" fill="#9BD2FF" fill-opacity=".55"/>
+            </pattern>
+            <clipPath id="clipGlobe"><circle cx="280" cy="280" r="144"/></clipPath>
+          </defs>
+
+          <circle cx="280" cy="280" r="252" fill="url(#gGlow)"/>
+          <circle cx="280" cy="280" r="206" fill="none" stroke="#3B82F6" stroke-opacity=".14" stroke-dasharray="1 7"/>
+
+          <!-- 극궤도(지구 뒤) -->
+          <ellipse cx="280" cy="280" rx="62" ry="212" transform="rotate(18 280 280)" fill="none" stroke="#A5B4FC" stroke-opacity=".32" stroke-width="1.2" stroke-dasharray="2 6"/>
+          <g class="orb-node n-back">
+            <circle cx="345" cy="78" r="9" fill="#A5B4FC" fill-opacity=".18"/>
+            <circle cx="345" cy="78" r="3.2" fill="#DDD6FE"/>
+          </g>
+          <g class="orb-node n-back">
+            <circle cx="214" cy="481" r="8" fill="#A5B4FC" fill-opacity=".16"/>
+            <circle cx="214" cy="481" r="2.8" fill="#DDD6FE"/>
+          </g>
+
+          <!-- 지구본 -->
+          <circle cx="280" cy="280" r="144" fill="url(#gGlobe)" stroke="#7FB4F6" stroke-opacity=".38"/>
+          <g clip-path="url(#clipGlobe)">
+            <rect x="136" y="136" width="288" height="288" fill="url(#pDots)"/>
+            <g stroke="#9CC8F7" stroke-opacity=".18" fill="none" stroke-width="1">
+              <ellipse cx="280" cy="280" rx="144" ry="144"/>
+              <ellipse cx="280" cy="280" rx="108" ry="144"/>
+              <ellipse cx="280" cy="280" rx="56" ry="144"/>
+              <ellipse cx="280" cy="280" rx="144" ry="108"/>
+              <ellipse cx="280" cy="280" rx="144" ry="56"/>
+              <line x1="136" y1="280" x2="424" y2="280"/>
+            </g>
+            <circle cx="280" cy="280" r="144" fill="url(#gShade)"/>
+          </g>
+          <path d="M200 176a128 128 0 0 1 72 -46" fill="none" stroke="#EAF4FF" stroke-opacity=".5" stroke-width="1.4" stroke-linecap="round"/>
+
+          <!-- 궤도: 425(청) / 초소형 군집(민트) -->
+          <ellipse cx="280" cy="280" rx="234" ry="170" transform="rotate(-21 280 280)" fill="none" stroke="url(#gOrbit)" stroke-width="1.8"/>
+          <ellipse cx="280" cy="280" rx="214" ry="150" transform="rotate(28 280 280)" fill="none" stroke="url(#gOrbitMicro)" stroke-width="1.4" stroke-dasharray="6 6"/>
+
+          <!-- 지상체 · 데이터 링크 -->
+          <g class="ground-link" aria-hidden="true">
+            <path d="M280 424v62" stroke="#60A5FA" stroke-opacity=".9" stroke-width="1.3" stroke-dasharray="3 6" fill="none" class="ground-dash"/>
+            <path d="M259 486h42l-6 12h-30z" fill="#0E2748" stroke="#93C5FD" stroke-opacity=".85" stroke-width="1.2" stroke-linejoin="round"/>
+            <path d="M280 470v16" stroke="#93C5FD" stroke-opacity=".8" stroke-width="1.4"/>
+            <circle cx="280" cy="492" r="3.2" fill="#93C5FD" fill-opacity=".95"/>
+            <ellipse cx="280" cy="492" rx="0" ry="0" fill="none" stroke="#93C5FD" stroke-opacity="0" stroke-width="1" class="gs-ping"/>
+          </g>
+          <!-- 425사업 정찰위성 (궤도 이동) -->
+          <g class="sat-425" aria-hidden="true">
+            <animateMotion dur="56s" begin="-6.46s" repeatCount="indefinite" rotate="auto" path="M 498.5 196.1 A 234 170 -21 1 1 61.5 363.9 A 234 170 -21 1 1 498.5 196.1"/>
+            <g transform="scale(1.32)">
+            <!-- 스캔 빔 -->
+            <g class="sat-beam">
+              <path d="M1 15L-14 64L32 64Z" fill="url(#gBeam)" opacity="1"/>
+              <path d="M10.5 22v40" stroke="#A5C8F5" stroke-opacity=".85" stroke-width="1" stroke-dasharray="3 5" class="beam-dash"/>
+            </g>
+            <!-- 위성 광휘 -->
+            <circle cx="2" cy="2" r="26" fill="url(#gSatGlow)" opacity=".8"/>
+            <!-- 태양전지판 -->
+            <g class="sat-wings">
+              <rect x="-40" y="-9.6" width="23.5" height="19.2" rx="1" fill="url(#gPanel)" stroke="#8FC0F0" stroke-width=".9"/>
+              <path d="M-34.2 -9.6v19.2M-28.4 -9.6v19.2M-22.6 -9.6v19.2M-40 0h23.5" stroke="#D6E9FF" stroke-width=".5" stroke-opacity=".45" fill="none"/>
+              <path d="M-40 -9.6h23.5" stroke="#EAF3FF" stroke-width="1" stroke-opacity=".9"/>
+              <path d="M-40 9.6h23.5" stroke="#5B86B8" stroke-width=".7" stroke-opacity=".7"/>
+              <rect x="16.5" y="-9.6" width="23.5" height="19.2" rx="1" fill="url(#gPanel)" stroke="#8FC0F0" stroke-width=".9"/>
+              <path d="M22.3 -9.6v19.2M28.1 -9.6v19.2M33.9 -9.6v19.2M16.5 0h23.5" stroke="#D6E9FF" stroke-width=".5" stroke-opacity=".45" fill="none"/>
+              <path d="M16.5 -9.6h23.5" stroke="#EAF3FF" stroke-width="1" stroke-opacity=".9"/>
+              <path d="M16.5 9.6h23.5" stroke="#5B86B8" stroke-width=".7" stroke-opacity=".7"/>
+              <rect x="-16.8" y="-1.8" width="5.8" height="3.6" fill="#A6C6E8"/>
+              <rect x="11" y="-1.8" width="5.8" height="3.6" fill="#A6C6E8"/>
+            </g>
+            <!-- 본체 -->
+            <g class="sat-bus">
+              <rect x="-2" y="-7.6" width="16" height="15.2" rx="2" fill="#1A3A61" stroke="#E8F2FF" stroke-width="1.1"/>
+              <rect x="0.4" y="-6.2" width="6" height="3.4" rx=".4" fill="#D8B45A" fill-opacity=".6" stroke="#F5DCA0" stroke-opacity=".8" stroke-width=".4"/>
+              <rect x="-1" y="-1.4" width="14" height="3.4" rx=".6" fill="#0B1E36" stroke="#7FA5CE" stroke-opacity=".55" stroke-width=".5"/>
+              <path d="M-2 -4.6h16" stroke="#9CC0E6" stroke-opacity=".4" stroke-width=".6"/>
+              <circle cx="10.3" cy="-4.4" r="1.1" fill="#93C5FD" fill-opacity=".85"/>
+              <!-- EO/IR 광학 탑재체 -->
+              <rect x="-11" y="6.6" width="7.8" height="9" rx="1.4" fill="#0E2643" stroke="#B9D4F2" stroke-width="1"/>
+              <ellipse cx="-7.1" cy="15.2" rx="3.2" ry="1.5" fill="#08192C" stroke="#7DD3FC" stroke-width="1"/>
+              <circle cx="-7.1" cy="15.2" r=".8" fill="#7DD3FC"/>
+              <!-- SAR 안테나(포물면) -->
+              <path d="M1.2 9.4Q10.8 28.2 20.4 9.4Z" fill="#2B5581" stroke="#BCD4EE" stroke-width=".9" stroke-linejoin="round"/>
+              <path d="M2 9.4Q10.8 12.6 19.6 9.4" fill="none" stroke="#EAF4FF" stroke-width="1.1" stroke-opacity=".6"/>
+              <ellipse cx="10.8" cy="9.4" rx="9.6" ry="2.6" fill="#0A1B30" fill-opacity=".92" stroke="#D3E6FB" stroke-width="1"/>
+              <path d="M10.8 12v7.4" stroke="#B9D4F2" stroke-width=".9"/>
+              <circle cx="10.8" cy="20.4" r="1.6" fill="#E6F1FF"/>
+              <!-- S밴드 안테나 -->
+              <path d="M6 -7.6v-6.4" stroke="#CFE3FB" stroke-width=".9"/>
+              <circle cx="6" cy="-15.2" r="1.7" fill="#A5C8F5" class="sat-blink"/>
+            </g>
+            </g>
+          </g>
+          <!-- 425 정찰위성 이름표 (같은 궤도·같은 주기, rotate="0"으로 항상 수평) -->
+          <g class="sat-tag" aria-hidden="true">
+            <animateMotion dur="56s" begin="-6.46s" repeatCount="indefinite" rotate="0" path="M 498.5 196.1 A 234 170 -21 1 1 61.5 363.9 A 234 170 -21 1 1 498.5 196.1"/>
+            <rect x="-40" y="55" width="80" height="18" rx="9"/>
+            <text x="0" y="67.5" text-anchor="middle">425 정찰위성</text>
+          </g>
+
+          <!-- 초소형 군집위성 4기 (궤도 이동) -->
+          <g class="orb-micro m-a" aria-hidden="true">
+            <animateMotion dur="36s" begin="-4s" repeatCount="indefinite" rotate="auto" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-13.5" y="-3.1" width="8" height="6.2" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <rect x="5.5" y="-3.1" width="8" height="6.2" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <rect x="-4.2" y="-3.7" width="8.4" height="7.4" rx="1.1" fill="#10322C" stroke="#A7F3D0" stroke-width="1"/>
+            <circle cx="0" cy="-5.2" r="1.5" fill="#6EE7B7" class="micro-blink"/>
+          </g>
+          <!-- 초소형 군집 이름표 (선도 위성에 부착, 항상 수평) -->
+          <g class="sat-tag tag-micro" aria-hidden="true">
+            <animateMotion dur="36s" begin="-4s" repeatCount="indefinite" rotate="0" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-35" y="16" width="70" height="17" rx="8.5"/>
+            <text x="0" y="28" text-anchor="middle">초소형 군집</text>
+          </g>
+          <g class="orb-micro m-b" aria-hidden="true">
+            <animateMotion dur="36s" begin="-6.36s" repeatCount="indefinite" rotate="auto" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-3.6" y="-9.6" width="7.2" height="4" rx=".5" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".7"/>
+            <rect x="-3.6" y="5.6" width="7.2" height="4" rx=".5" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".7"/>
+            <rect x="-11" y="-3.4" width="7" height="6.8" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".7"/>
+            <rect x="4" y="-3.4" width="7" height="6.8" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".7"/>
+            <rect x="-4" y="-4" width="8" height="8" rx="1.2" fill="#123A32" stroke="#A7F3D0" stroke-width="1"/>
+            <circle cx="0" cy="0" r="1.6" fill="#6EE7B7" fill-opacity=".9" class="micro-blink"/>
+          </g>
+          <g class="orb-micro m-c" aria-hidden="true">
+            <animateMotion dur="36s" begin="-8.73s" repeatCount="indefinite" rotate="auto" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-12" y="-3" width="12" height="6" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <path d="M-9 -3v6M-6 -3v6M-3 -3v6" stroke="#6EE7B7" stroke-opacity=".55" stroke-width=".4"/>
+            <rect x="1.6" y="-4.2" width="7.6" height="8.4" rx="1.1" fill="#10322C" stroke="#A7F3D0" stroke-width="1"/>
+            <path d="M5.4 -4.2v-4.6" stroke="#A7F3D0" stroke-width=".8"/>
+            <circle cx="5.4" cy="-9.6" r="1.4" fill="#6EE7B7" class="micro-blink"/>
+          </g>
+          <g class="orb-micro m-d" aria-hidden="true">
+            <animateMotion dur="36s" begin="-11.09s" repeatCount="indefinite" rotate="auto" path="M 469 380.5 A 214 150 28 1 1 91.1 179.5 A 214 150 28 1 1 469 380.5"/>
+            <rect x="-12.5" y="-3.4" width="9" height="6.8" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <rect x="4" y="-3.4" width="9" height="6.8" rx=".6" fill="#0D3A31" stroke="#6EE7B7" stroke-width=".8"/>
+            <rect x="-3.6" y="-4" width="7.2" height="8" rx="1.1" fill="#10322C" stroke="#A7F3D0" stroke-width="1"/>
+            <circle cx="0" cy="0" r="1.5" fill="#6EE7B7" fill-opacity=".85" class="micro-blink"/>
+          </g>
+
+          <text x="280" y="540" text-anchor="middle" fill="#8FB4DE" font-size="10.5" font-family="monospace" letter-spacing="1.4">GROUND</text>
+          <text x="280" y="40" text-anchor="middle" fill="#8FB4DE" font-size="10.5" font-family="monospace" letter-spacing="1.6">LEO · SSO</text>
+        </svg>
+        <span class="hero-tag t1"><i class="dot dot-eo"></i>425 EO/IR · SAR</span>
+        <span class="hero-tag t2"><i class="dot dot-cluster"></i>초소형 군집</span>
+        <span class="hero-tag t3"><i class="dot dot-allied"></i>민간·동맹 연계</span>
+        <span class="hero-tag t4"><i class="dot dot-ai"></i>AI 판독·지상체</span>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="hero-kpis" role="list" aria-label="핵심 지표">
+        <div class="kpi" role="listitem"><span class="kpi-v">5기</span><span class="kpi-k">425사업 전력화</span></div>
+        <div class="kpi" role="listitem"><span class="kpi-v">1조 4,223억</span><span class="kpi-k">초소형위성체계 (2022–2030)</span></div>
+        <div class="kpi" role="listitem"><span class="kpi-v">2027–2035</span><span class="kpi-k">군정찰위성-Ⅱ 개발계획</span></div>
+        <div class="kpi" role="listitem"><span class="kpi-v">106건</span><span class="kpi-k">100% 공개 출처</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 왜 우주 -->
+  <section class="section slide s-a sx-cobalt" id="why">
+    <span class="slide-wm" aria-hidden="true">01</span>
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="slide-tag"><b>01</b><span>왜 우주</span><em>WHY SPACE</em></div>
+        <h2>고도별 감시정찰 비교: 지상·공중 한계 극복과 우주 자산의 역할</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>땅에 붙은 센서는 <b>좁게 오래</b>, 항공기는 <b>넓게 잠깐</b>, 위성은 <b>넓은 곳을 반복해서</b> 봄. 그래서 넓은 바다를 자주 들여다보려면 위성이 필요함.</p>
+        </div>
+      </div>
+      <p class="sec-desc">
+        지상 센서·항공기·위성은 대체 관계가 아니라 관측 범위와 재방문, 생존성, 전천후성에서 서로 다른 구조를 가짐.
+        아래 비교는 측정 성능값이 아니라 구조적 차이임.
+      </p>
+
+      <div class="compare mt20">
+        <article>
+          <span class="lvl">GROUND</span>
+          <h3>지상 · 고정 센서</h3>
+          <p class="sub">거점과 경계선을 상시 관측</p>
+          <svg class="diagram" viewBox="0 0 240 96" aria-hidden="true">
+            <line x1="8" y1="80" x2="232" y2="80" stroke="#CBD5E1" stroke-width="1.5"/>
+            <path d="M56 80 L48 60 h16 z" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1"/>
+            <circle cx="56" cy="54" r="5" fill="#2563EB"/>
+            <path d="M56 56 L34 80 H78 Z" fill="#2563EB" fill-opacity=".10" stroke="#2563EB" stroke-opacity=".45" stroke-dasharray="3 3"/>
+            <rect x="104" y="70" width="9" height="10" fill="#FDE68A" stroke="#B45309"/>
+            <rect x="152" y="64" width="8" height="16" fill="#FDE68A" stroke="#B45309"/>
+            <rect x="186" y="72" width="7" height="8" fill="#FDE68A" stroke="#B45309"/>
+            <text class="lbl" x="8" y="92">고정 위치 · 좁은 시야</text>
+          </svg>
+          <ul class="arrow-list">
+            <li>고정 위치는 상시 보지만 시야가 좁음</li>
+            <li>이동 표적·넓은 해역은 다루기 어려움</li>
+            <li>위치가 노출되면 우선 표적이 됨</li>
+          </ul>
+        </article>
+        <article>
+          <span class="lvl">AIR</span>
+          <h3>공중 · 항공기/UAV</h3>
+          <p class="sub">작전구역과 항로 단위</p>
+          <svg class="diagram" viewBox="0 0 240 96" aria-hidden="true">
+            <line x1="8" y1="80" x2="232" y2="80" stroke="#CBD5E1" stroke-width="1.5"/>
+            <path d="M86 30 l30 8 l-30 8 l6 -8 z" fill="#E2E8F0" stroke="#64748B" stroke-width="1"/>
+            <path d="M116 38 L44 80 H188 Z" fill="#2563EB" fill-opacity=".07" stroke="#2563EB" stroke-opacity=".35" stroke-dasharray="4 4"/>
+            <path d="M148 60 q7 -9 14 0 q7 -9 14 0" fill="none" stroke="#CBD5E1" stroke-width="1.6"/>
+            <text class="lbl" x="8" y="92">출격·체공 시간 종속</text>
+          </svg>
+          <ul class="arrow-list">
+            <li>작전구역을 넓게 보는 데 유리함</li>
+            <li>출격·체공 시간에 종속됨</li>
+            <li>영공·방공망과 기상에 노출됨</li>
+          </ul>
+        </article>
+        <article>
+          <span class="lvl">SPACE</span>
+          <h3>우주 · 정찰위성</h3>
+          <p class="sub">국가·해역 전역, 반복 관측</p>
+          <svg class="diagram" viewBox="0 0 240 96" aria-hidden="true">
+            <path d="M8 96 Q120 44 232 96" fill="none" stroke="#CBD5E1" stroke-width="1.5"/>
+            <ellipse cx="120" cy="22" rx="86" ry="9" fill="none" stroke="#DBEAFE" stroke-width="1" stroke-dasharray="3 4"/>
+            <circle cx="120" cy="18" r="4.6" fill="#2563EB"/>
+            <path d="M120 22 L64 88 M120 22 L176 88" stroke="#2563EB" stroke-opacity=".5" stroke-width="1" stroke-dasharray="3 3"/>
+            <path d="M64 88 H176" stroke="#2563EB" stroke-width="2"/>
+            <text class="lbl" x="8" y="60">고도 수백 km</text>
+          </svg>
+          <ul class="arrow-list">
+            <li>수백~수천 km 단위를 한 번에 관측함</li>
+            <li>군집이면 하루 수회 재관측함 (425는 4~6회 <span class="badge amber">기업 발표</span> <a class="srclink" href="archive.html?source=SRC-226">SRC-226</a>)</li>
+            <li>SAR은 주·야간·악천후에도 관측함</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="grid g2 mt20">
+        <div class="card">
+          <div class="card-kicker">EO / IR · 전자광학·적외선</div>
+          <p>사람이 보는 가시광·열을 관측함. 판독이 직관적이나 구름·야간에 제약이 있음. 425사업 1호기가 이 센서를 탑재함.</p>
+        </div>
+        <div class="card">
+          <div class="card-kicker">SAR · 영상레이더</div>
+          <p>전파를 쏘고 반사 신호를 합성해 영상을 만듦. 주·야간과 악천후에도 관측 가능함. 425 2~5호기가 SAR임.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 체계 구조 -->
+  <section class="section slide s-b sx-violet" id="structure">
+    <span class="slide-wm" aria-hidden="true">02</span>
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="slide-tag"><b>02</b><span>체계 구조</span><em>ARCHITECTURE</em></div>
+        <h2>한국 군 ISR 2대 축: 정밀 감시(425사업)와 반복 감시(초소형위성체계)</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>아주 자세히 보는 눈(<b>425사업</b>)과 자주 들여다보는 눈(<b>초소형위성체계</b>) — 둘은 대체가 아니라 <b>역할이 다름</b>.</p>
+        </div>
+      </div>
+      <p class="sec-desc">
+        두 사업은 대체가 아니라 역할 분담 관계임. 425사업은 위성·지상체·활용을 한 묶음으로 완성한 체계이고,
+        초소형위성체계는 검증위성 → 군집 → 지상체 순으로 조달을 쌓는 구조임.
+      </p>
+
+      <div class="grid g2 mt20">
+        <div class="card accent">
+          <div class="card-head">
+            <span class="card-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9.2" y="9.3" width="5.6" height="5.4" rx="1.2"/>
+                <circle cx="12" cy="12" r="1.5"/>
+                <path d="M9.2 12H6.4M14.8 12h2.8"/>
+                <rect x="1.8" y="10.3" width="4.6" height="3.4" rx=".7"/>
+                <rect x="17.6" y="10.3" width="4.6" height="3.4" rx=".7"/>
+                <path d="M12 9.3V6.7"/>
+                <circle cx="12" cy="5.4" r="1.15"/>
+              </svg>
+            </span>
+            <span class="card-title">425사업 · 군 정찰위성</span>
+            <span class="badge blue">정밀 감시</span>
+          </div>
+          <p>EO/IR 1기 + SAR 4기와 425 지상체로 구성됨. 5기 모두 발사(2023.12~2025.11)를 마치고 전력화 단계에 있음.</p>
+          <div class="arch mt14">
+            <div class="arch-layer space">
+              <div class="al-k"><b>관측</b>5기 운용</div>
+              <div class="al-b">
+                <div class="chip eo"><b>EO/IR 1기</b><small>1호기 · 2023.12 발사</small></div>
+                <div class="chip sar"><b>SAR 4기</b><small>2~5호기 · 2024.04~2025.11</small></div>
+              </div>
+            </div>
+            <div class="arch-layer ground">
+              <div class="al-k"><b>지상</b>쎄트렉아이 공급</div>
+              <div class="al-b">
+                <div class="chip"><b>425 지상체</b><small>관제 · 영상 수신 · 처리 · 배포</small></div>
+              </div>
+            </div>
+          </div>
+          <p class="mt14"><a class="btn" href="history.html#acq">1~5호기 단계 추적 →</a></p>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-ico" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="12" rx="9.2" ry="4.6" transform="rotate(-24 12 12)"/>
+                <ellipse cx="12" cy="12" rx="4.6" ry="9.2" transform="rotate(-24 12 12)" stroke-dasharray="2 2.6" opacity=".5"/>
+                <circle cx="12" cy="12" r="1.6"/>
+                <circle cx="5.2" cy="13.9" r="1.25"/>
+                <circle cx="18.6" cy="9.5" r="1.25"/>
+                <circle cx="9.1" cy="6.4" r="1.05"/>
+                <circle cx="15.1" cy="17.7" r="1.05"/>
+                <circle cx="20.4" cy="13.6" r=".9"/>
+              </svg>
+            </span>
+            <span class="card-title">초소형위성체계</span>
+            <span class="badge amber">반복 감시</span>
+          </div>
+          <p>SAR 검증위성으로 기술을 확인한 뒤 군집위성으로 확장하고, 군지상체로 운용을 받치는 3단 구조임. 현재 계약·선정 단계임.</p>
+          <div class="arch mt14">
+            <div class="arch-layer space">
+              <div class="al-k"><b>위성</b>검증 → 군집</div>
+              <div class="al-b">
+                <div class="chip sar"><b>SAR 검증위성</b><small>한화시스템·KAI · 2023.05 계약</small></div>
+                <div class="chip sar"><b>SAR 군집위성</b><small>2026.10.30 우선협상 선정</small></div>
+              </div>
+            </div>
+            <div class="arch-layer ground">
+              <div class="al-k"><b>지상</b>LIG넥스원</div>
+              <div class="al-b">
+                <div class="chip"><b>초소형위성 군지상체</b><small>임무계획 · 관제 · 영상 처리·배포</small></div>
+              </div>
+            </div>
+          </div>
+          <p class="mt14"><a class="btn" href="history.html#micro">검증→군집 경로 보기 →</a></p>
+        </div>
+      </div>
+
+      <p class="tbl-note mt14">
+        SAR 선행연구·기업 개발과 해외 상용영상 조달은 두 사업의 비교 맥락으로 함께 다룸.
+        계획 규모와 계약 금액은 집계 범위가 달라 합산하지 않음 — <a href="history.html#budget">ISR History ③ 예산</a>에서 기준과 함께 확인.
+      </p>
+    </div>
+  </section>
+
+  <!-- 03 분석 범위 -->
+  <section class="section slide s-a sx-teal" id="scope">
+    <span class="slide-wm" aria-hidden="true">03</span>
+    <div class="wrap">
+      <div class="slide-head">
+        <div class="slide-tag"><b>03</b><span>분석 범위</span><em>SCOPE</em></div>
+        <h2>브리핑 구성: 지난 10년과 향후 10년, 그 사이에 AI·AX 거점</h2>
+        <div class="tldr">
+          <span class="tldr-k">10초 핵심 요약</span>
+          <p>기록(<b>ISR History</b>)과 전망(<b>Future ISR</b>)을 나란히 놓고, 국방 AI 적용안은 <b>AI·AX 거점</b> 페이지로 떼어 냄. AI 활용 방법과 출처까지 <b>개요 포함 6개 페이지</b>로 이어짐.</p>
+        </div>
+      </div>
+      <p class="sec-desc">
+        기준 시점 2026년의 기록과 계획을 한 화면에서 비교하고, 페이지마다 장표 수와 근거 규모를 함께 표시함.
+      </p>
+
+      <div class="scope-six mt20">
+        <a class="linkcard cur" href="index.html" aria-current="page">
+          <span class="lk">INTRO · 현재 장</span>
+          <b>개요</b>
+          <span>고도별 감시 비교(지상·공중·우주), 425와 초소형 2대 축, 읽는 범위</span>
+          <span class="meta">장표 3개 · 핵심 지표 4개</span>
+          <span class="go">지금 보는 페이지</span>
+        </a>
+        <a class="linkcard" href="history.html">
+          <span class="lk">HISTORY</span>
+          <b>ISR History</b>
+          <span>정책 계보, 획득 6단계, 연도별 예산, 변곡점, 주체, 성과와 한계</span>
+          <span class="meta">2016–2026 · 장표 6개 · 공개 기록 83건</span>
+          <span class="go">기록 보기 →</span>
+        </a>
+        <a class="linkcard" href="future.html">
+          <span class="lk">FUTURE</span>
+          <b>Future ISR</b>
+          <span>5개 장표 전략: 공식 로드맵, 소유·구독·혼합 조달, 유럽·민간 ISR, 2036 시나리오, 정책 제언 3건</span>
+          <span class="meta">2026–2036 · 장표 5개</span>
+          <span class="go">전략 보기 →</span>
+        </a>
+        <a class="linkcard" href="ax-hub.html">
+          <span class="lk">AX HUB</span>
+          <b>AI·AX 거점</b>
+          <span>AI 판독 병목과 지상 4구간 지연, 학습데이터 3분리·검증 지표, 국방부 AX 거점 5개소, 양재 1년 시범</span>
+          <span class="meta">장표 4개 · 거점 5개소 · 표준영상 6만 7천 장</span>
+          <span class="go">적용안 보기 →</span>
+        </a>
+        <a class="linkcard" href="methodology.html">
+          <span class="lk">METHOD</span>
+          <b>방법론·AI</b>
+          <span>4단계 작업 흐름, 오류 교정 7건, 6단계 검증, 사람과 AI 역할 분담</span>
+          <span class="meta">장표 4개 · 원문 대조 46건</span>
+          <span class="go">방법 보기 →</span>
+        </a>
+        <a class="linkcard" href="archive.html">
+          <span class="lk">ARCHIVE</span>
+          <b>출처·자료실</b>
+          <span>공개 자료 106건 검색·필터, 본문 사용 위치, 원문 대조 기록</span>
+          <span class="meta">장표 3개 · 100% 공개 출처</span>
+          <span class="go">자료실 가기 →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<nav class="pager" aria-label="다음 장으로 이동">
+  <div class="wrap">
+    <a class="next" href="history.html"><span class="pk">다음 장 →</span> ISR History</a>
+  </div>
+</nav>
+
+<footer>
+  <div class="wrap">
+    <div class="fbrand">
+      <span class="mark" aria-hidden="true" style="width:20px;height:20px;border-radius:5px;background:linear-gradient(145deg,#1E3A8A,#2563EB);display:inline-block"></span>
+      우주기반 감시정찰 브리핑 · 2016–2036
+    </div>
+    <p>공개 문헌과 공개 원문만 인용한 연구 브리핑임. 기관의 공식 입장이 아니며, 팀의 정리·제언을 포함함.</p>
+    <nav class="fnav" aria-label="바닥 메뉴">
+      <a href="index.html">개요</a>
+      <a href="history.html">ISR History</a>
+      <a href="future.html">Future ISR</a>
+      <a href="ax-hub.html">AI·AX 거점</a>
+      <a href="methodology.html">방법론·AI</a>
+      <a href="archive.html">출처·자료실</a>
+    </nav>
+    <p>원자료 기준일 2026-11-13 · 유럽·민간 ISR 보완 확인일 2026-12-01 · 국방 AI·AX 거점 보완 확인일 2026-12-05 · 공개 출처 106건(내부·비공개 0건).
+    계획서의 목표·기한과 실제 집행·운용 실적은 구분해 표시하며, 확인되지 않은 수치는 제시하지 않음.</p>
+  </div>
+</footer>
+
+<script>
+/* 모션 최소화(prefers-reduced-motion) 환경: 궤도 위성 애니메이션을 정지 상태로 고정 */
+(function () {
+  var orb = document.querySelector('.orb');
+  if (!orb || !orb.pauseAnimations) return;
+  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function apply() {
+    if (mq.matches) { orb.pauseAnimations(); orb.setCurrentTime(0); }
+    else { orb.setCurrentTime(0); orb.unpauseAnimations(); }
+  }
+  apply();
+  if (mq.addEventListener) mq.addEventListener('change', apply);
+})();
+</script>
+<script src="js/site.js?v=20261205u"></script>
+</body>
+</html>
